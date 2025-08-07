@@ -1,0 +1,260 @@
+@media(max-width:450px){
+
+
+  header{
+    width: 100%;
+    height: 60px;
+    background-color: darkcyan;
+    padding: 10px 20px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+header nav{
+    position: absolute;
+    top:60px;
+    left:-300px;
+    background-color: darkorange;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap:20px;
+    padding: 60px 30px;
+    width: 300px;
+    height: calc( 100vh - 100px);
+    transition: 0.5s;
+    z-index: 100;
+}
+
+nav a{
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap:15px;
+     font-size: 25px;
+     color:white;
+     opacity: 0.6;
+     transition: 0.5s;
+}
+
+nav a:hover{
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.brand{
+    display: flex;
+    align-items: center;
+    gap:10px;
+
+}
+
+.brand b{
+    color:white;
+}
+
+.brand img{
+    filter: invert(10);
+}
+
+.menu-btn{
+    width: 30px;
+    height: 30px;
+    background-color: transparent;
+    border: none;
+    background-image: url("menu.png");
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+
+/* main  styling*/
+main{
+   width: 100%;
+   min-height: calc(100vh - 100px);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   overflow-y: auto;
+}
+
+.banner{
+    width: 100%;
+    height: calc(100vh - 100px);
+   background: linear-gradient(rgba(13, 170, 201, 0.6), rgba(8, 142, 172, 0.6)),url("banner.jpg");
+   background-size: cover;
+   background-position: center center;
+   display: flex;
+   flex-direction: column;
+   justify-content: flex-start;
+   align-items: center;
+   padding: 60px 20px;
+
+}
+
+.banner h1{
+    color:white;
+    font-size: 40px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.banner p{
+    color:white;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    width: 80%;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.social{
+    width: 80%;
+    background-color: darkcyan;
+    padding: 10px 20px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+}
+.social a img{
+    width: 25px;
+    transition: 0.5s;
+}
+
+.social a:hover img{
+    transform: scale(1.3);
+}
+
+
+/* convert form styling */
+form{
+    width: 90%;
+    height: fit-content;
+    background-color: white;
+    padding: 40px 20px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.1);
+    gap:25px;
+
+}
+
+form h3{
+    color:darkorange;
+    font-size: 20px;
+}
+
+form label{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap:4px;
+}
+
+form label select, form label input{
+    width: 100%;
+    padding: 10px 20px;
+    border: 1px solid darkcyan;
+    outline: none;
+    font-size: 18px;
+}
+
+form label select:focus,
+form label input:focus {
+  border-color: darkorange;
+}
+
+.btn-group{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+
+}
+
+
+.btn-group button{
+    width: 48%;
+    height: fit-content;
+    padding: 10px 15px;
+    font-size: 16px;
+    border:none;
+    background-color: darkorange;
+    color:white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.5s;
+    gap:20px;
+}
+
+
+.result-box{
+    width: 90%;
+    height: fit-content;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    gap:5px;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.1);
+}
+
+
+.result-box small{
+    color:darkorange;
+    font-weight: bold;
+    font-size: 18px;
+}
+footer{
+    width: 100%;
+    height: 40px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer p{
+    font-size: 11px;
+    color:black;
+}
+
+
+
+
+
+
+/* utlity class */
+.show-nav {
+    left: 0;
+}
+
+.change-menu-bg {
+    background-image: url("close.png");
+    background-size: cover;
+    transform: rotate(180deg);
+
+}
+
+}

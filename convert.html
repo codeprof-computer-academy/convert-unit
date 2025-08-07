@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter | convert now</title>
+    <link rel="shortcut icon" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mobile.css">
+</head>
+
+<body>
+
+    <header>
+        <span class="brand">
+            <img src="logo.png" alt="" width="30">
+            <b>unit-converter</b>
+        </span>
+        <nav class="navbar">
+            <a href="index.html"> <img src="home.png" alt="" width="25"> Home </a>
+            <a href="about.html"> <img src="about.png" alt="" width="25"> About App </a>
+            <a href="convert.html"> <img src="convert.png" alt="" width="25"> Unit Converter </a>
+            <a href="contact.html"> <img src="contact.png" alt="" width="25"> Contact us </a>
+        </nav>
+        <button class="menu-btn"></button>
+    </header>
+    <main>
+         <form class="convert-form">
+                <h3>Unit Converter</h3>
+                <label>
+                     from:
+                     <select class="from">
+                            <option value="">--</option>
+                            <option value="cm">centimeter</option>
+                            <option value="m">meter</option>
+                            <option value="km">kilometer</option>
+                            <option value="mi">miles</option>
+                     </select>
+                </label>
+
+                <label>
+                    to:
+                    <select class="to">
+                        <option value="">--</option>
+                        <option value="cm">centimeter</option>
+                        <option value="m">meter</option>
+                        <option value="km">kilometer</option>
+                        <option value="mi">miles</option>
+                    </select>
+                </label>
+
+                <label>
+                    Enter Value
+                    <input type="number" required class="measured-value">
+                </label>
+
+               <span class="btn-group">
+                   <button type="submit">Convert →</button>
+                   <button type="button">Clear →</button>
+               </span>
+
+
+         </form>
+
+         <div class="result-box">
+                <span><small class="from-unit">cm</small> ⇋ <small class="to-unit">m</small></span>
+                 <h1 class="result">0.0</h1>
+         </div>
+    </main>
+    <footer>
+        <p> &copy; Copyright <span class="year"></span>. All rights reserved. Designed by Codeprof Academy </p>
+    </footer>
+
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
